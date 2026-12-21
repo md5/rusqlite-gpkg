@@ -32,7 +32,7 @@ pub fn generate_gpkg_to_opfs(
             "points",
             "geom",
             GeometryType::Point,
-            Dimension::Xy,
+            AxesSpec::xy(),
             4326,
             &columns,
         )
